@@ -1,5 +1,11 @@
 # TDYCODER LLM Editor
 
+> [!IMPORTANT]
+> **TDYCODER is being replaced by Lumo Studio, coming soon.**
+> Lumo Studio is the new custom script division of Agency Scripts: describe your FiveM script, Lumo builds it, tests it on a real test server and connects to your own server, right in the browser. No local models, nothing to install.
+> TDYCODER is no longer developed. The Early Access release stays available for now but is deprecated.
+> More: **[lumobot.net](https://lumobot.net)**
+
 🤖 **Advanced AI-Powered Code Editor** - Created by TDYSKY © 2025
 
 A professional code editor with integrated AI assistant powered by local LLM models. Experience the power of AI-assisted coding with complete privacy and offline capabilities.
